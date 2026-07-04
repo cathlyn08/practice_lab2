@@ -1,0 +1,1 @@
+print("ET0735 (DevOps for AIoT) - PractLab2 - Introduction to Python")
